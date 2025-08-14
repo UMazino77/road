@@ -9,7 +9,7 @@ async fn main() {
     let mut vehicles_left: Vec<Vehicle> = vec![];
     let mut vehicles_right: Vec<Vehicle> = vec![];
     let mut traffic_lights = make_lights();
-    let mut all_vehicles: Vec<Vec<Vehicle>> = vec![vec![]];
+    let mut all_vehicles: Vec<Vec<Vehicle>> ;
 
 
     request_new_screen_size(800.0, 800.0);
